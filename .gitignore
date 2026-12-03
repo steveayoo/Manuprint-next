@@ -42,3 +42,7 @@ next-env.d.ts
 node_modules/
 .next/
 .env
+# cloudflare
+.open-next
+.wrangler
+.dev.vars
